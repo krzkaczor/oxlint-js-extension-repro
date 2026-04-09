@@ -1,0 +1,16 @@
+{
+  "options": {
+    "typeAware": true
+  },
+  "plugins": ["import"],
+  "rules": {
+    "import/extensions": [
+      "error",
+      "never",
+      {
+        "checkTypeImports": true,
+        "js": "never"
+      }
+    ]
+  }
+}

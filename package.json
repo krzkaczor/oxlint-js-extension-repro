@@ -1,0 +1,17 @@
+{
+  "name": "oxlint-js-extension-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint:oxlint": "oxlint index.ts",
+    "lint:eslint": "eslint index.ts",
+    "lint:compare": "npm run lint:oxlint; npm run lint:eslint"
+  },
+  "devDependencies": {
+    "@typescript-eslint/parser": "^8.58.1",
+    "eslint": "^9.39.4",
+    "eslint-plugin-import": "^2.32.0",
+    "oxlint": "^1.59.0",
+    "oxlint-tsgolint": "^0.20.0"
+  }
+}
